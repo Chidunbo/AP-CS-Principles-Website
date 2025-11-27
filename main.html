@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AP CS Principles</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14" fill="%23FFEB3B" stroke="%23FFC107" stroke-width="1.5"/><circle cx="12" cy="13" r="1.5" fill="%23333"/><circle cx="20" cy="13" r="1.5" fill="%23333"/><path d="M 10 17 Q 16 20 22 17" stroke="%23333" stroke-width="1.2" fill="none" stroke-linecap="round"/><rect x="14" y="25" width="4" height="3" rx="1" fill="%23FFC107" stroke="%23FF9800" stroke-width="1"/><rect x="15" y="28" width="2" height="2" rx="0.5" fill="%23FF9800"/></svg>') 16 16, auto;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 3rem;
+            max-width: 800px;
+            width: 90%;
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .container:hover {
+            transform: scale(1.02);
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.4);
+        }
+
+        .container:active {
+            transform: scale(0.98);
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container" onclick="window.location.href='page2.html'">
+        <h1>AP CS Principles</h1>
+        <p class="subtitle">Welcome to AP Computer Science Principles</p>
+        <p style="color: #999; font-size: 0.9rem; margin-top: 1rem;">Click anywhere on this box to continue →</p>
+    </div>
+</body>
+</html>
